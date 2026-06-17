@@ -1,0 +1,3 @@
+[submodule "tryonai"]
+	path = tryonai
+	url = https://github.com/kalmods21-afk/tryonai

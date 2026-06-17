@@ -90,7 +90,7 @@ export default function Subscription() {
 
             <div className="card-actions">
               <div className="price">
-                <span className="price-currency">$</span>799
+                <span className="price-currency">$</span>499
                 <span className="price-period">Limited</span>
               </div>
 
